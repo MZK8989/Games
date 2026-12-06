@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="回る機械の糸を割り箸に巻き取って、わたあめを作る60秒のゲーム。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ゲーム集" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:title" content="わたあめ職人 | ゲーム集" />
+  <meta property="og:description" content="回る機械の糸を割り箸に巻き取って、わたあめを作る60秒のゲーム。" />
+  <meta property="og:url" content="https://mzk8989.github.io/Games/wataame/" />
+  <meta property="og:image" content="https://mzk8989.github.io/Games/wataame/ogp.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="わたあめ職人 | ゲーム集" />
+  <meta name="twitter:description" content="回る機械の糸を割り箸に巻き取って、わたあめを作る60秒のゲーム。" />
+  <meta name="twitter:image" content="https://mzk8989.github.io/Games/wataame/ogp.png" />
+  <meta name="theme-color" content="#140c26" />
+  <title>わたあめ職人</title>
+  <script type="module" crossorigin src="./assets/index-D60ONAyI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CMHmxWyO.css">
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="pad" aria-label="ここで円を描いて割り箸を回す"></div>
+
+  <header id="top" hidden>
+    <div id="palette" role="radiogroup" aria-label="糸の色"></div>
+    <div class="hud">
+      <div class="pill"><span class="k">残り</span><b id="time">60.0</b><span class="u">秒</span></div>
+      <div class="pill"><span class="k">重さ</span><b id="weight">0.0</b><span class="u">g</span></div>
+    </div>
+  </header>
+
+  <aside id="gauge" hidden>
+    <canvas id="profile" width="80" height="260"></canvas>
+    <div class="lbl">横から</div>
+  </aside>
+
+  <div id="ring" hidden></div>
+  <div id="hint" hidden>
+    <div class="hint-ring"></div>
+    <p>ここで<b>円</b>を描いて回す<br />円ごと<b>上下</b>にずらすと割り箸も上下</p>
+  </div>
+
+  <footer id="meter" hidden>
+    <div id="warn"></div>
+    <div class="bar">
+      <div class="zone slow"></div><div class="zone good"></div><div class="zone fast"></div>
+      <div id="needle"></div>
+    </div>
+    <div class="meter-lbl"><span>回す速さ</span><b id="speedval">0.0</b><span>回/秒</span></div>
+  </footer>
+
+  <div id="big" aria-live="polite"></div>
+
+  <section id="title">
+    <div class="noren"><span>わ</span><span>た</span><span>あ</span><span>め</span></div>
+    <div class="sign">
+      <h1>わたあめ職人</h1>
+      <p class="lead">回る機械から出る糸を、割り箸に巻き取る。制限時間は60秒。</p>
+      <ol class="rules">
+        <li><b>円を描く</b>と割り箸が回る。遅いとスカスカ、速いと糸が切れる。</li>
+        <li><b>円ごと上下</b>にずらすと、割り箸が上下する。巻く高さを変えて形を作る。</li>
+        <li>スマホを<b>傾ける</b>と割り箸も傾いて、形がいびつになる。</li>
+        <li>上の<b>色</b>をタップすると糸の色が変わる（採点には関係なし）。</li>
+      </ol>
+      <button id="btn-start" class="btn red" type="button">仕込み開始</button>
+      <p class="note" id="sensor-note">傾きセンサーが使えないときは、手ぶれが自動で入ります。</p>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <div class="showcase"></div>
+    <div class="sheet" id="sheet"></div>
+  </section>
+
+</body>
+</html>
