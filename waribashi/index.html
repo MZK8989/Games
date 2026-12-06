@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="割り箸を5膳、木目を読んで、きれいに半分に割るゲーム。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ゲーム集" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:title" content="わりばし二等分 | ゲーム集" />
+  <meta property="og:description" content="割り箸を5膳、木目を読んで、きれいに半分に割るゲーム。" />
+  <meta property="og:url" content="https://mzk8989.github.io/Games/waribashi/" />
+  <meta property="og:image" content="https://mzk8989.github.io/Games/waribashi/ogp.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="わりばし二等分 | ゲーム集" />
+  <meta name="twitter:description" content="割り箸を5膳、木目を読んで、きれいに半分に割るゲーム。" />
+  <meta name="twitter:image" content="https://mzk8989.github.io/Games/waribashi/ogp.png" />
+  <meta name="theme-color" content="#e0472f" />
+  <title>わりばし二等分</title>
+  <script type="module" crossorigin src="./assets/index-Cj_VDzWV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CcGAUsL7.css">
+</head>
+<body>
+  <canvas id="stage"></canvas>
+
+  <header id="hud" hidden>
+    <div class="hud-row">
+      <span id="count">1 / 5</span>
+      <span id="mode"></span>
+      <span id="chips"></span>
+    </div>
+  </header>
+  <p id="hint"></p>
+
+  <div id="pop" hidden>
+    <div class="sfx">パキッ</div>
+    <div class="num">0</div>
+    <div class="say"></div>
+    <div class="detail"></div>
+  </div>
+
+  <section id="title">
+    <div class="pack">
+    <canvas id="t-stick" aria-hidden="true"></canvas>
+    <div class="sleeve">
+      <p class="pre">おてもと</p>
+      <h1>わりばし<br />二等分</h1>
+      <p class="lead">割り箸を5膳。<br />きれいに半分に割れるかな。</p>
+      <ul class="how">
+        <li><b>2本指</b>でつまんで、左右に開く（画面のどこでもOK）</li>
+        <li><b>1本指・マウス</b>なら、箸の下のほうをつまんで箸に沿って動かす</li>
+        <li>割る前に、1本指でドラッグすると箸を回せる</li>
+      </ul>
+      <button class="btn big" id="btn-start" type="button">はじめる</button>
+    </div>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <div class="paper">
+      <p class="r-mode" id="r-mode"></p>
+      <canvas id="r-pairs"></canvas>
+      <p class="r-score"><span id="r-total">0</span><small>/ 500点</small></p>
+      <p class="r-rank" id="r-rank"></p>
+      <p class="r-comment" id="r-comment"></p>
+      <p class="r-manner" id="r-manner" hidden></p>
+      <p class="r-sub" id="r-splinters"></p>
+      <ol class="r-list" id="r-list"></ol>
+      <div id="r-share"></div>
+      <button class="btn ghost" id="btn-again" type="button">もう一度</button>
+    </div>
+  </section>
+
+</body>
+</html>

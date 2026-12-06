@@ -148,6 +148,7 @@
     globe: '<svg viewBox="0 0 64 64" aria-hidden="true"><g class="s1" stroke-width="3"><circle cx="32" cy="32" r="25"/><ellipse cx="32" cy="32" rx="11" ry="25"/><path d="M8 24h48M8 40h48"/></g></svg>',
     road: '<svg viewBox="0 0 64 64" aria-hidden="true"><path class="f1" d="M27 14h10l19 44H8z"/><g class="s2" stroke-width="3" stroke-linecap="round"><path d="M32 24v5M32 35v7M32 48v8"/></g><circle class="f2" cx="32" cy="8" r="4"/></svg>',
     candy: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="f2" x="30" y="38" width="4" height="24" rx="2"/><g class="f1"><ellipse cx="32" cy="25" rx="17" ry="20"/><circle cx="32.0" cy="6.0" r="6.2"/><circle cx="41.2" cy="9.0" r="6.2"/><circle cx="47.5" cy="17.1" r="6.2"/><circle cx="48.8" cy="27.7" r="6.2"/><circle cx="44.8" cy="37.4" r="6.2"/><circle cx="36.8" cy="43.2" r="6.2"/><circle cx="27.2" cy="43.2" r="6.2"/><circle cx="19.2" cy="37.4" r="6.2"/><circle cx="15.2" cy="27.7" r="6.2"/><circle cx="16.5" cy="17.1" r="6.2"/><circle cx="22.8" cy="9.0" r="6.2"/></g></svg>',
+    sticks: '<svg viewBox="0 0 64 64" aria-hidden="true"><g class="f1"><rect x="25" y="3" width="6.5" height="22" rx="1.2"/><rect x="32.5" y="3" width="6.5" height="22" rx="1.2"/></g><path class="f2" d="M18 22l28-5v41a3 3 0 0 1-3 3H21a3 3 0 0 1-3-3z"/></svg>',
     can: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="f1" x="15" y="12" width="34" height="46" rx="4"/><ellipse class="f2" cx="32" cy="12" rx="17" ry="5"/><g class="f2"><circle cx="25" cy="49" r="3.4"/><circle cx="34" cy="50" r="3.4"/><circle cx="41" cy="48" r="3"/><circle cx="30" cy="42" r="3"/></g></svg>'
   };
   /* "added" is the day each game was first published (from the Games history) */
@@ -160,7 +161,8 @@
     { k: 'globe', h: 'madatasukaru', added: '2026-11-17', n: 'どこ？マダガスカル！', d: '3Dの地球を回して、お題の国を探すゲーム。速さとヒントで得点が決まる', c: '#1f8fb5', a: '#1f8fb5', b: '#1f8fb5' },
     { k: 'road', h: 'kaerimichi', added: '2026-11-23', n: '帰り道', d: '目覚めた街で、遠くの光を目指すゲーム', c: '#6f8294', a: '#6f8294', b: '#e4572e' },
     { k: 'can', h: 'corneject', added: '2026-11-24', n: '缶底残留固形物の最適排出論', d: '缶を傾け、揺らして、スープを残さず飲む実験ゲーム', c: '#e0a800', a: '#6b7c8a', b: '#d99a00' },
-    { k: 'candy', h: 'wataame', added: '2026-12-06', n: 'わたあめ職人', d: '回る機械の糸を割り箸に巻き取って、わたあめを作る60秒のゲーム', c: '#d63a24', a: '#ff8fbd', b: '#b8874a' }
+    { k: 'candy', h: 'wataame', added: '2026-12-06', n: 'わたあめ職人', d: '回る機械の糸を割り箸に巻き取って、わたあめを作る60秒のゲーム', c: '#d63a24', a: '#ff8fbd', b: '#b8874a' },
+    { k: 'sticks', h: 'waribashi', added: '2026-12-06', n: 'わりばし二等分', d: '割り箸を5膳、木目を読んで、きれいに半分に割るゲーム', c: '#a8713a', a: '#d29a4e', b: '#e0472f' }
   ];
   var items = GAMES.map(function (g, i) {
     var li = document.createElement('li');
